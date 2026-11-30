@@ -1,0 +1,50 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: white;
+    color:black;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: black;
+}
+.LipoRa{
+    padding: 20px;
+    color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+div{
+    font-size: 80px;
+}
+div.accroche{
+    font-size: 20px;
+}
+.lipora{
+    display: flex;
+    flex-direction: row;
+}
+.Lipo{
+    color:blue;
+}
+.Ra{
+    color: white;
+}
+nav{
+    background-color: blue;
+    border-radius:30px 30px 0 0;
+}
+button{
+    background-color: none;
+    border: none;
+    margin: 30px;
+    padding: 0 10px 0 10px;
+    font-size: 20px;
+    border-radius: 20px;
+}
